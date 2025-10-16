@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Elyscent</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    /* ===== CONTACT PAGE STYLES ===== */
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #fdfbf9;
+      color: #333;
+    }
+    header {
+      background-color: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 0;
+    }
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      color: #3a2e2e;
+      font-weight: bold;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #444;
+      margin: 0 10px;
+      transition: 0.3s;
+    }
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: #b47b44; /* accent color */
+    }
+
+    /* ===== HERO SECTION ===== */
+    .hero {
+      background: linear-gradient(to right, #f3ebe6, #fdfbf9);
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+      font-family: 'Playfair Display', serif;
+      margin-bottom: 10px;
+      color: #2d1f18;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      color: #6a5c58;
+    }
+
+    /* ===== CONTACT FORM ===== */
+    .contact-section {
+      padding: 60px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .contact-form {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      width: 100%;
+      max-width: 550px;
+    }
+    .form-group {
+      margin-bottom: 18px;
+    }
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 500;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+      outline: none;
+    }
+    input:focus, textarea:focus {
+      border-color: #b47b44;
+    }
+    button {
+      background-color: #b47b44;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 12px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+      width: 100%;
+    }
+    button:hover {
+      opacity: 0.9;
+    }
+    #formStatus {
+      margin-top: 15px;
+      text-align: center;
+      font-weight: 500;
+    }
+
+    /* ===== CONTACT INFO (extra) ===== */
+    .contact-info {
+      text-align: center;
+      margin-top: 40px;
+    }
+    .contact-info p {
+      color: #555;
+      line-height: 1.6;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background-color: #3a2e2e;
+      color: #fff;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 50px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Elyscent</div>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="products.html">Shop</a>
+          <a href="about.html">About</a>
+          <a href="contact.html" class="active">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <h1>Contact Us</h1>
+    <p>We’d love to hear from you — your feedback helps us craft better experiences.</p>
+  </section>
+
+  <!-- ===== CONTACT FORM ===== -->
+  <section class="contact-section">
+    <form class="contact-form" id="contactForm">
+      <div class="form-group">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required />
+      </div>
+
+      <div class="form-group">
+        <label for="email">Your Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required />
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+      </div>
+
+      <button type="submit">Send Message</button>
+      <div id="formStatus"></div>
+    </form>
+
+    <div class="contact-info">
+      <p><strong>Email:</strong> support@elyscent.com</p>
+      <p><strong>Phone:</strong> +1 (800) 555-ELYS</p>
+      <p><strong>Location:</strong> New York, USA</p>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2025 Elyscent — Heaven in every breath.</p>
+  </footer>
+
+  <!-- ===== FORM FUNCTIONALITY ===== -->
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const message = document.getElementById("message").value.trim();
+      const status = document.getElementById("formStatus");
+
+      if (!name || !email || !message) {
+        status.style.color = "red";
+        status.textContent = "⚠️ Please fill out all fields.";
+        return;
+      }
+
+      // show success message (for now this is frontend-only)
+      status.style.color = "green";
+      status.textContent = "✅ Thank you! Your message has been sent successfully.";
+
+      // reset form
+      this.reset();
+    });
+  </script>
+</body>
+</html>

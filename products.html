@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Perfumes • Elyscent</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">✨ Elyscent</a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="products.html" class="active">Perfumes</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+        <div style="display:flex;align-items:center;gap:12px">
+        <a href="cart.html" class="btn-outline" style="padding:8px 12px">🛒 Cart <span id="cart-count" style="margin-left:8px;font-weight:700">0</span></a>
+        <button id="themeToggle" class="theme-toggle">Dark Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <header class="section-header">
+        <h1>Our Perfume Collection</h1>
+        <p class="muted">Discover Elyscent — heaven in every breath.</p>
+      </header>
+
+      <!-- Controls 
+      <div class="controls" style="display:flex;gap:12px;margin-bottom:20px;">
+        <input id="search" type="search" placeholder="Search perfumes..." style="flex:1;padding:10px;border-radius:10px;border:1px solid rgba(0,0,0,0.1)">
+        <select id="category" style="padding:10px;border-radius:10px;border:1px solid rgba(0,0,0,0.1)">
+          <option value="">All Categories</option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+          <option value="Unisex">Unisex</option>
+        </select>
+      </div> -->
+      
+
+      <!-- Where products will appear -->
+      <div id="products-grid" class="product-grid"></div>
+      <p id="error-msg" class="muted" style="text-align:center;display:none;">Failed to load products.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><p>© <span id="year"></span> Elyscent</p></div>
+  </footer>
+
+  <!-- SCRIPTS: products first, then global -->
+  <script defer src="js/products.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>

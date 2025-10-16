@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | Elyscent</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    /* ===== ABOUT PAGE STYLES ===== */
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #fdfbf9;
+      color: #333;
+    }
+    header {
+      background-color: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 0;
+    }
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      color: #3a2e2e;
+      font-weight: bold;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #444;
+      margin: 0 10px;
+      transition: 0.3s;
+    }
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: #b47b44; /* accent color */
+    }
+
+    /* ===== HERO SECTION ===== */
+    .hero {
+      background: linear-gradient(to right, #f3ebe6, #fdfbf9);
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+      font-family: 'Playfair Display', serif;
+      margin-bottom: 10px;
+      color: #2d1f18;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      color: #6a5c58;
+    }
+
+    /* ===== ABOUT CONTENT ===== */
+    .about-section {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      padding: 60px 20px;
+    }
+    .about-text {
+      flex: 1;
+      min-width: 300px;
+    }
+    .about-text h2 {
+      font-family: 'Playfair Display', serif;
+      color: #2d1f18;
+      margin-bottom: 10px;
+    }
+    .about-text p {
+      color: #444;
+      line-height: 1.7;
+      margin-bottom: 15px;
+    }
+    .about-image {
+      flex: 1;
+      min-width: 300px;
+      text-align: center;
+    }
+    .about-image img {
+      width: 100%;
+      max-width: 450px;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    /* ===== MISSION SECTION ===== */
+    .mission {
+      background-color: #fff;
+      padding: 50px 20px;
+      text-align: center;
+    }
+    .mission h2 {
+      font-family: 'Playfair Display', serif;
+      margin-bottom: 10px;
+      color: #2d1f18;
+    }
+    .mission p {
+      color: #555;
+      line-height: 1.7;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background-color: #3a2e2e;
+      color: #fff;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Elyscent</div>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="products.html">Shop</a>
+          <a href="about.html" class="active">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <h1>About Elyscent</h1>
+    <p>Heaven in every breath — where fragrance becomes emotion.</p>
+  </section>
+
+  <!-- ===== ABOUT CONTENT ===== -->
+  <section class="about-section container">
+    <div class="about-text">
+      <h2>Our Story</h2>
+      <p>
+        Founded with a passion for timeless fragrances, Elyscent is more than a perfume brand — 
+        it’s an experience of luxury, elegance, and emotion. 
+        We craft each scent with love and care, blending the world’s finest ingredients 
+        to create fragrances that stay in your memory long after the first breath.
+      </p>
+      <p>
+        Every Elyscent bottle carries a promise — to inspire confidence, enhance individuality, 
+        and bring a touch of heaven to your every day.
+      </p>
+    </div>
+
+    <div class="about-image">
+      <img src="assets/images/about-perfume.jpg" alt="Elyscent Perfume Collection" />
+    </div>
+  </section>
+
+  <!-- ===== MISSION ===== -->
+  <section class="mission">
+    <h2>Our Mission</h2>
+    <p>
+      To create fragrances that evoke emotions, memories, and beauty — one scent at a time.  
+      At Elyscent, we believe perfume is a reflection of your soul, 
+      and we are dedicated to making every spray feel like a piece of heaven.
+    </p>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2025 Elyscent — Heaven in every breath.</p>
+  </footer>
+
+</body>
+</html>
